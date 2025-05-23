@@ -1,1 +1,9 @@
-Welcome to the RecommendationSystem wiki!
+1.
+1.
+1. 
+1. Описание архитектуры
+   1. Диаграмма компонентов приложения или диаграмма классов
+   1. [Диаграмма поведения (Activity Diagram)](//www.plantuml.com/plantuml/png/dLBBhjCm4DtxAwpix_q4T7b8LsplxH89MOcRLZW9YfqLGeAM1n85DYnv2FK7sYg1qBJb5yP_n7XAZ55BaLXKjMVEENFcn1VQYD9KcM9A3Wqt1I_7wSZmP5pAs8oBd34HcwBa4No67NHs1j_mVmKBEu76tICkDAyywWDMj_YhuIiqzWbrCz_z0grzIimDBAYdcHiaybH9wYC7LWx5yT306eTjIBB6aI-WXUyHVyGUYlY1I1rZ3ZyGk41EHx0M6XxAEBvZL5h6Gak_nzI-nFR4pZXIjlOPx2Bk_AJItCs7HO3_H4XqtUFNzerz1UqU7oifojiY7adD7hFJnkxby14hIzXHPmCjXzgDtrzmJeE6rtXwpZsxXGvvDLf-zxT8sdyik49LJCNFjg-ZNwlULEhELQNajJGwK7YF2akQJWe1bOWYINfMG9exFz0TfoJI3phXb5B6bzNdZL5FUwlNHfXUWg8-fNCq9_ksrxgISP7zyRa6b_Tl5GPp_5_LGNePw3BDpyvk-CUqluLFXMLK2fEaYW_ALmu-4rKF4s4LrVrsT0rj_Jxoy_C0U27pfChKJm00)
+1. [Документ REST API](https://github.com/amba404/RecommendationSystem/blob/master/openapi.yaml)
+
+
