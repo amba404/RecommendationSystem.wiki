@@ -14,7 +14,7 @@
 Java 17, Maven, Spring Boot, Hibernate, Liquibase, H2 Database, Postgres, Caffeine, Jdbc, JPA, Swagger, OpenAPI
 
 ### Выполнил: ###
-Гузенков Андрей Владимирович aka Amba404
+Гузенков Андрей Владимирович aka Amba
 
 ### Документация ###
 1. [Требования User-Story + Non-Functional](../wiki/requirements)
